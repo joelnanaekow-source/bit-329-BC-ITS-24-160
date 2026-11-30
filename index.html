@@ -3,12 +3,137 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Me</title>
+  <title>About Me | [Your Full Name]</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: grid;
+      place-items: center;
+      background: #f3f6fb;
+      color: #1f2937;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .profile-card {
+      width: 100%;
+      max-width: 680px;
+      padding: 40px;
+      background: #ffffff;
+      border: 1px solid #e1e7ef;
+      border-radius: 16px;
+      box-shadow: 0 12px 32px rgba(31, 41, 55, 0.08);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #2563eb;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      color: #14213d;
+      font-size: clamp(2rem, 6vw, 3rem);
+    }
+
+    .intro {
+      margin: 0 0 28px;
+      color: #536174;
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: #14213d;
+      font-size: 1.15rem;
+    }
+
+    .details {
+      margin: 0;
+      border-top: 1px solid #e8edf4;
+    }
+
+    .details div {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid #e8edf4;
+    }
+
+    dt {
+      color: #536174;
+      font-weight: 700;
+    }
+
+    dd {
+      margin: 0;
+      color: #1f2937;
+    }
+
+    footer {
+      margin-top: 28px;
+      color: #738095;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 480px) {
+      .profile-card {
+        padding: 28px 22px;
+      }
+
+      .details div {
+        grid-template-columns: 1fr;
+        gap: 5px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>About Me</h1>
-  <p>Name: JOEL EKOW FYNN</p>
-  <p>Index number: BC/ITS/24/160</p>
-  <p>Programme: COMPUTER SCIENCE</p>
+  <main class="profile-card">
+    <p class="eyebrow">Student Profile</p>
+    <h1>About Me</h1>
+
+    <p class="intro">
+      Hello, my name is <strong>[Your Full Name]</strong>.
+      I am a student in <strong>[Your Programme]</strong>, developing my
+      knowledge through coursework and practical projects.
+    </p>
+
+    <section aria-labelledby="details-heading">
+      <h2 id="details-heading">My Details</h2>
+
+      <dl class="details">
+        <div>
+          <dt>Name</dt>
+          <dd>[Your Full Name]</dd>
+        </div>
+        <div>
+          <dt>Index Number</dt>
+          <dd>BC/ITS/24/160</dd>
+        </div>
+        <div>
+          <dt>Programme</dt>
+          <dd>[Your Programme]</dd>
+        </div>
+      </dl>
+    </section>
+
+    <footer>
+      Created as part of my learning journey in technology.
+    </footer>
+  </main>
 </body>
 </html>
